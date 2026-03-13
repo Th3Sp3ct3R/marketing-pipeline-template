@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "lastUpdated": null,
+  "bestTimes": {
+    "instagram": ["10:00", "13:00", "19:00"],
+    "tiktok": ["09:00", "12:00", "17:00"]
+  },
+  "formatPerformance": {
+    "carousel": { "avgEngagement": null, "avgReach": null, "postCount": 0 },
+    "reel": { "avgEngagement": null, "avgReach": null, "postCount": 0 },
+    "story": { "avgEngagement": null, "avgReach": null, "postCount": 0 },
+    "single": { "avgEngagement": null, "avgReach": null, "postCount": 0 }
+  },
+  "topHooks": [],
+  "topHashtags": [],
+  "recommendations": [],
+  "contentPillarPerformance": {
+    "educational": { "avgEngagement": null, "postCount": 0 },
+    "social_proof": { "avgEngagement": null, "postCount": 0 },
+    "product_demo": { "avgEngagement": null, "postCount": 0 },
+    "bts": { "avgEngagement": null, "postCount": 0 },
+    "community": { "avgEngagement": null, "postCount": 0 }
+  }
+}

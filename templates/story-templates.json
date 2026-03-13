@@ -1,0 +1,53 @@
+{
+  "types": {
+    "poll": {
+      "description": "Engagement poll to drive interaction",
+      "slides": 3,
+      "structure": ["Context slide", "Poll slide", "Reveal/CTA slide"],
+      "examples": [
+        {"question": "How many followers did you gain last month?", "options": ["0-100", "100-500", "500+", "Lost followers"]},
+        {"question": "What's harder about Instagram growth?", "options": ["Creating content", "Finding your audience"]},
+        {"question": "Would you let AI handle your DMs?", "options": ["Already do", "Never"]}
+      ]
+    },
+    "quiz": {
+      "description": "Knowledge quiz about Instagram growth",
+      "slides": 4,
+      "structure": ["Question slide", "Options slide", "Answer reveal", "CTA slide"],
+      "examples": [
+        {"question": "What drives more growth in 2026?", "correct": "Keywords in captions", "wrong": ["More hashtags", "Posting 5x/day"]},
+        {"question": "What's the ideal carousel length?", "correct": "6-8 slides", "wrong": ["3 slides", "10+ slides"]}
+      ]
+    },
+    "countdown": {
+      "description": "Build anticipation for a launch or feature",
+      "slides": 3,
+      "structure": ["Teaser slide", "Feature preview", "Countdown + CTA"],
+      "use_for": ["New feature launches", "Pricing changes", "Case study drops"]
+    },
+    "bts": {
+      "description": "Behind-the-scenes glimpse of the product/team",
+      "slides": 4,
+      "structure": ["Scene setter", "Process reveal", "Interesting detail", "CTA/question"],
+      "examples": [
+        "How our Targeting Agent scans 10,000 profiles per night",
+        "A look inside the Pixel 7a device farm",
+        "Building the DM Agent's personality engine"
+      ]
+    },
+    "tip_of_day": {
+      "description": "Quick actionable growth tip",
+      "slides": 3,
+      "structure": ["Tip headline", "Explanation + how-to", "Save this + CTA"],
+      "examples": [
+        "Turn on keyword-rich captions TODAY",
+        "The 3-second rule for carousel hooks",
+        "Why your bio needs a clear CTA"
+      ]
+    }
+  },
+  "dimensions": {
+    "width": 1080,
+    "height": 1920
+  }
+}

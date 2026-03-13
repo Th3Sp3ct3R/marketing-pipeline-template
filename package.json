@@ -1,0 +1,27 @@
+{
+  "name": "marketing-pipeline",
+  "version": "1.0.0",
+  "description": "Persistent marketing automation pipeline — daily content generation, publishing, and self-improving analytics",
+  "private": false,
+  "type": "module",
+  "scripts": {
+    "analyze": "node scripts/analyze-web.js",
+    "plan": "node pipeline/content-planner.js",
+    "generate:carousel": "bash scripts/generate-slides.sh",
+    "generate:reel": "node scripts/generate-reel.js",
+    "generate:story": "node scripts/generate-story.js",
+    "generate:single": "node scripts/generate-single-post.js",
+    "publish": "node scripts/publish-content.js",
+    "analytics": "bash scripts/check-analytics.sh",
+    "learn": "node scripts/learn-from-analytics.js",
+    "pipeline": "node pipeline/content-engine.js",
+    "setup": "bash setup.sh"
+  },
+  "dependencies": {
+    "playwright": "^1.58.0",
+    "node-cron": "^3.0.3",
+    "dotenv": "^16.4.7",
+    "winston": "^3.17.0",
+    "sharp": "^0.33.5"
+  }
+}

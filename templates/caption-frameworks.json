@@ -1,0 +1,45 @@
+{
+  "frameworks": {
+    "education": {
+      "structure": "Hook line → Value dump (3-5 bullet points) → Engagement question → CTA → Hashtags",
+      "tone": "Authority with approachability. Teach, don't preach.",
+      "length": "150-300 words",
+      "example": "Stop using hashtags like it's 2023.\n\nThe Instagram algorithm in 2026 prioritizes:\n→ Keywords in your caption (not hashtags)\n→ Save-to-impression ratio\n→ Watch time on Reels\n→ DM conversations from your content\n→ Profile visits from Explore\n\nHashtags still help for discovery, but they're the seasoning — not the main course.\n\nWhat's working for YOUR growth right now? Drop it below.\n\nLink in bio for the full 2026 algorithm breakdown."
+    },
+    "product": {
+      "structure": "Problem statement → Agitation → Solution (InstaGrowth) → Specific result → CTA",
+      "tone": "Confident but not pushy. Let results speak.",
+      "length": "100-200 words",
+      "example": "Growing on Instagram shouldn't feel like a second job.\n\nBut here you are: posting daily, engaging for hours, still stuck at the same follower count.\n\nWhat if 6 AI agents handled it all — targeting, DMs, engagement, content — on real Pixel 7a devices, 24/7?\n\nThat's InstaGrowth. Real devices. Real growth. Zero risk.\n\nOne user went from 800 to 5,200 followers in 28 days.\n\nSee how it works → link in bio"
+    },
+    "social_proof": {
+      "structure": "Result headline → Story/context → Data points → Takeaway → CTA",
+      "tone": "Let the numbers do the talking. Genuine, not hype.",
+      "length": "100-200 words"
+    },
+    "bts": {
+      "structure": "Scene description → What we're building/testing → Why it matters → Question for audience",
+      "tone": "Casual, transparent, builder-community vibe",
+      "length": "80-150 words"
+    },
+    "community": {
+      "structure": "Relatable observation → Shared experience → Hot take or question → Invite discussion",
+      "tone": "Conversational, meme-adjacent, community-building",
+      "length": "50-100 words"
+    }
+  },
+  "hashtag_strategy": {
+    "count": "3-7 per post",
+    "placement": "End of caption (not in comments)",
+    "mix": "2 broad + 2 niche + 1-3 branded",
+    "branded": ["#InstaGrowth", "#InstaGrowthAI", "#GrowWithAI"],
+    "niche": ["#InstagramGrowth2026", "#AIforInstagram", "#InstagramAutomation", "#SocialMediaAI", "#GrowthHacking"],
+    "broad": ["#InstagramTips", "#SocialMediaMarketing", "#DigitalMarketing", "#ContentCreator", "#OnlineBusiness"]
+  },
+  "keyword_strategy": {
+    "note": "In 2026, keywords in captions matter more than hashtags for discovery",
+    "primary_keywords": ["Instagram growth", "AI agents", "grow Instagram followers", "Instagram automation", "social media growth"],
+    "secondary_keywords": ["real devices", "engagement rate", "DM automation", "content scheduling", "audience targeting"],
+    "usage": "Weave 2-3 primary keywords naturally into every caption"
+  }
+}

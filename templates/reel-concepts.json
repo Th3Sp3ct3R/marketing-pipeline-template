@@ -1,0 +1,50 @@
+{
+  "formats": {
+    "tutorial": {
+      "description": "Step-by-step walkthrough of a growth technique",
+      "structure": ["Hook (3s)", "Problem (5s)", "Step 1 (5s)", "Step 2 (5s)", "Step 3 (5s)", "Result + CTA (7s)"],
+      "duration": "30-45s",
+      "examples": [
+        "How to find your ideal audience on Instagram in 2026",
+        "3 settings you NEED to change on your IG right now",
+        "How AI agents find followers while you sleep"
+      ]
+    },
+    "before_after": {
+      "description": "Transformation reveal with data",
+      "structure": ["Before state (5s)", "The change (5s)", "After state with data (10s)", "How (10s)", "CTA (5s)"],
+      "duration": "30-35s",
+      "examples": [
+        "Account at 500 followers → 5K in 30 days",
+        "0.8% engagement → 4.2% engagement transformation",
+        "Manual DMs vs AI-powered outreach results"
+      ]
+    },
+    "myth_busting": {
+      "description": "Debunk a common Instagram myth with facts",
+      "structure": ["State the myth (5s)", "Why people believe it (5s)", "The truth + data (10s)", "What to do instead (10s)", "CTA (5s)"],
+      "duration": "30-35s",
+      "examples": [
+        "\"Hashtags are dead\" — here's what actually happened",
+        "\"You need to post 3x/day\" — the data says otherwise",
+        "\"Automation = banned\" — only if you're doing it wrong"
+      ]
+    },
+    "trending_hook": {
+      "description": "Ride a trending audio or format with growth content",
+      "structure": ["Trending hook/audio (3s)", "Pivot to value (7s)", "Key insight (10s)", "Apply it (10s)", "CTA (5s)"],
+      "duration": "30-35s",
+      "examples": [
+        "POV: Your AI agents just found 200 ideal followers overnight",
+        "Things that just make sense: letting AI handle your DMs",
+        "Tell me you use InstaGrowth without telling me you use InstaGrowth"
+      ]
+    }
+  },
+  "cover_image_styles": [
+    "Bold text on gradient background with face/device",
+    "Split screen before/after with metrics overlay",
+    "Phone screen recording thumbnail with play button",
+    "Dark aesthetic with neon accent text"
+  ]
+}

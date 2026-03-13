@@ -1,0 +1,6 @@
+node_modules/
+output/
+.env
+logs/*.log
+*.pyc
+__pycache__/

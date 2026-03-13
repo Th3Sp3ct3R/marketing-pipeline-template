@@ -1,0 +1,36 @@
+{
+  "education": [
+    "Stop doing {bad_practice} on Instagram in 2026",
+    "The Instagram algorithm just changed. Here's what matters now.",
+    "{number} things I wish I knew before growing to {milestone}",
+    "Why your Instagram isn't growing (it's not what you think)",
+    "The {timeframe} Instagram growth strategy nobody talks about",
+    "I analyzed {number} viral posts. Here's the pattern.",
+    "Your competitors are doing THIS and you're not",
+    "The biggest Instagram myth in 2026 (debunked)"
+  ],
+  "product": [
+    "What happens when 6 AI agents run your Instagram for 30 days",
+    "Real devices. Real growth. Here's the difference.",
+    "We grew {number} followers in {timeframe}. Here's exactly how.",
+    "Why automation tools keep getting banned (and why ours don't)",
+    "The secret behind {result}: 6 AI agents working 24/7",
+    "Before InstaGrowth vs. After InstaGrowth",
+    "How {agent_name} found {number} ideal followers in one night"
+  ],
+  "social_proof": [
+    "From {start} to {end} followers: a real InstaGrowth case study",
+    "\"I didn't believe it until I saw my analytics\" — real user story",
+    "{number}% engagement rate increase in {timeframe}",
+    "What our users say after 30 days with InstaGrowth",
+    "The results speak for themselves. Here's the data."
+  ],
+  "slide_arc": {
+    "1": "Hook — stop the scroll with bold claim or question",
+    "2": "Problem — relatable pain point your audience faces",
+    "3": "Agitation — why existing solutions fail / what's at stake",
+    "4": "Solution — introduce the approach or framework",
+    "5": "Feature/Evidence — specific proof, data, or feature highlight",
+    "6": "CTA — clear next step (save, follow, link in bio)"
+  }
+}
